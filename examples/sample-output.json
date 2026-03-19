@@ -1,0 +1,35 @@
+[
+  {
+    "supplier_name": "Acme Supplies Lda",
+    "invoice_number": "FAT-2024-00892",
+    "invoice_date": "2024-11-15",
+    "payment_deadline": "2024-12-15",
+    "description": "Office equipment and maintenance services",
+    "amount_excl_vat": 1250.00,
+    "vat_amount": 287.50,
+    "amount_incl_vat": 1537.50,
+    "file_link": "https://drive.google.com/file/d/EXAMPLE_FILE_ID_1"
+  },
+  {
+    "supplier_name": "TechSoft Solutions SA",
+    "invoice_number": "FS2024-11-0047",
+    "invoice_date": "2024-11-20",
+    "payment_deadline": "2024-12-20",
+    "description": "Software licensing - November 2024",
+    "amount_excl_vat": 890.00,
+    "vat_amount": 204.70,
+    "amount_incl_vat": 1094.70,
+    "file_link": "https://drive.google.com/file/d/EXAMPLE_FILE_ID_2"
+  },
+  {
+    "supplier_name": "Global Logistics PT",
+    "invoice_number": "GL-NOV-2024-334",
+    "invoice_date": "2024-11-28",
+    "payment_deadline": "2024-12-28",
+    "description": "Freight and handling services",
+    "amount_excl_vat": 450.00,
+    "vat_amount": 103.50,
+    "amount_incl_vat": 553.50,
+    "file_link": "https://drive.google.com/file/d/EXAMPLE_FILE_ID_3"
+  }
+]
